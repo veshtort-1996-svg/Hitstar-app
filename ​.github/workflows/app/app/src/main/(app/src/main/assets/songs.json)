@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1961_nezhnost",
+    "year": 1961,
+    "decade": 1960,
+    "artist": "Майя Кристалинская",
+    "title": "Нежность",
+    "isGroup": false,
+    "youtubeId": "7mP2Q3o3p1k",
+    "startSec": 35,
+    "durationSec": 20
+  },
+  {
+    "id": "1983_trava_u_doma",
+    "year": 1983,
+    "decade": 1980,
+    "artist": "Земляне",
+    "title": "Трава у дома",
+    "isGroup": true,
+    "youtubeId": "pC2J1b8n2_M",
+    "startSec": 45,
+    "durationSec": 20
+  },
+  {
+    "id": "1988_gruppa_krovi",
+    "year": 1988,
+    "decade": 1980,
+    "artist": "Кино",
+    "title": "Группа крови",
+    "isGroup": true,
+    "youtubeId": "xtxJm7ciwmc",
+    "startSec": 30,
+    "durationSec": 20
+  },
+  {
+    "id": "1996_tuchi",
+    "year": 1996,
+    "decade": 1990,
+    "artist": "Иванушки International",
+    "title": "Тучи",
+    "isGroup": true,
+    "youtubeId": "iV2ViNJFZC8",
+    "startSec": 40,
+    "durationSec": 20
+  }
+]
